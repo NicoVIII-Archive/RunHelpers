@@ -1,5 +1,10 @@
 # RunHelpers
 
+> [!WARNING]
+> **This project is no longer maintained.** I have moved to other workflows for my
+> build scripts and no longer use RunHelpers myself, so it will not receive further
+> updates. The repository is archived; the published packages stay available on NuGet.
+
 [![Nuget](https://img.shields.io/nuget/v/NicoVIII.RunHelpers?logo=nuget&style=flat-square)](https://www.nuget.org/packages/NicoVIII.RunHelpers/)
 [![Last commit](https://img.shields.io/github/last-commit/NicoVIII/RunHelpers?style=flat-square)](https://github.com/NicoVIII/RunHelpers/commits/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE.txt)
